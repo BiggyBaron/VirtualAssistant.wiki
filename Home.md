@@ -1,5 +1,7 @@
 ## Welcome to the Virtual Assistant wiki!
 
+![Virtual Assistant](./static/hello.gif)
+
 Virtual Assistant is the project of the Erasmus-Plus program students in the Middlesex University, London.
 The main idea of the system is to control Smart-Home environment with dialogue based control interface.
 The system is developed to to assists people with different preferences in their Activities of Dayly Life (ADL).
@@ -12,7 +14,8 @@ the developers and showed acceptable results in conflict resolution. The system 
 Reasoning module to resolve conflicts, Feed-Forward Artificial Neural Networks to classify 
 orders of the users and the reasons of the orders. Place of the research Sunny Hill House, Middlesex University, London.
 
-
+![VirtAss demo page](./mockup.png)
+Virtual Assistant Demo Page
 ## Research Question and Methodology
 
 The aim of the research is to create a voice based dialogue manager for multi-users
