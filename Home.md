@@ -1,6 +1,6 @@
 ## Welcome to the Virtual Assistant wiki!
 
-![Virtual Assistant](./static/hello.gif)
+![Virtual Assistant](./hello.gif)
 
 Virtual Assistant is the project of the Erasmus-Plus program students in the Middlesex University, London.
 The main idea of the system is to control Smart-Home environment with dialogue based control interface.
