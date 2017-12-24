@@ -15,7 +15,7 @@ Reasoning module to resolve conflicts, Feed-Forward Artificial Neural Networks t
 orders of the users and the reasons of the orders. Place of the research Sunny Hill House, Middlesex University, London.
 
 ![VirtAss demo page](./mockup.png)
-Virtual Assistant Demo Page
+Fig.1. Virtual Assistant Demo Page
 ## Research Question and Methodology
 
 The aim of the research is to create a voice based dialogue manager for multi-users

@@ -8,10 +8,12 @@ The system is module-component based.
 * Arrows is data transfer symbols.
 
 ![Architecture](arch.png)
+Fig.1. Architecture of the system  
 
 #### BLocks in the Architecture Diagram
 
 ![Legend](arch-legend.png)
+Fig.2. Legends of the architecture diagram  
 
 #### Diagram explanation
 
