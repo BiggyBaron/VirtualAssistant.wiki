@@ -1,5 +1,8 @@
 # Evaluation test info
 
+To obtain information about Evaluation Tests, please, go through the presentation by a link, please:
+[![SlideShow](./Evaluation%20Tests.png)](./Evaluation.pdf)  
+
 ### Research Project Title:
 Use of Case Based Reasoning to resolve conflicts when interacting with Virtual Assistant
 ### Name of Researcher:
@@ -30,8 +33,5 @@ technology proposed in the research.
 ### Confidentiality
 The collected information/data will be store in a secure location. No identifying information/data will
 be collected or store. Hence, all records will be anonymous.
-
-
-# Evaluation test procedure
 
 # Evaluation test results
