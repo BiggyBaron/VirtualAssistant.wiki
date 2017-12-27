@@ -1,5 +1,7 @@
 ## Welcome to the Virtual Assistant wiki!
 
+Hello...
+
 ![Virtual Assistant](./hello.gif)
 
 ### Wiki pages
