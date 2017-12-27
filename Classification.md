@@ -119,7 +119,7 @@ Let`s assume that *N* is neural network, *c* is number of connectors, *n* inputs
 4. Algorithm executes ANN with that inputs and weights and calculates delta from output set.
 5. Then it is applied Gradient Descent to the function *w↦E(F<sub>N</sub>(w, I), O)* with *w* from random value.
 6. Because *N* is superposition of the sigmoid functions it is obvious that it is differentiable, so at the point **a** which is defined by random weights and training set, *F<sub>N</sub>(w, I)* decreases at the direction of Negative gradient of *F<sub>N</sub>* at **a**, -𝝯*F<sub>N</sub>*.
-7. Then it gives us that *F<sub>N</sub>(w<sub>0</sub>, I)*\>*F<sub>N</sub>(w<sub>1</sub>, I)*\>*F<sub>N</sub>(w<sub>t</sub>, I)* because *(w<sub>t</sub>, I) = (w<sub>t-1</sub>, I) - 𝞭*𝝯*F<sub>N</sub>(w<sub>t-1</sub>, I), t≥0*. So, sequence converges to local minimum of *F<sub>N</sub>*.
+7. Then it gives us that *F<sub>N</sub>(w<sub>0</sub>, I)*\>*F<sub>N</sub>(w<sub>1</sub>, I)*\>*F<sub>N</sub>(w<sub>t</sub>, I)* because *(w<sub>t</sub>, I) = (w<sub>t-1</sub>, I) - 𝞭*𝝯*F<sub>N</sub>(w<sub>t-1</sub>, I), t≥0*. So, sequence converges to local minimum of *F<sub>N</sub>*. (𝞭 - Step size)
 8. Repeat with next sequence.  
 
 ##### Python example

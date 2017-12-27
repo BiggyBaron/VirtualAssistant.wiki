@@ -2,6 +2,21 @@
 
 ![Virtual Assistant](./hello.gif)
 
+### Wiki pages
+There are wiki pages about this project, you can find all information there.
+* [Home page](./Home.md)
+* [Terminology used](./Dictionary.md)
+* [Project structure: folders and files (What they do)](./Project%20structure.md)
+* [Architecture of the system](./Architecture.md)  
+0. [Main function that controls all systems](./Main%20functions.md)
+1. [Classification Component](./Classification.md)
+2. [Rule-Based Reasoner Module](./Rule%20Based%20Reasoner.md)
+3. [Case-Based Reasoner Module](./Case-Based%20Reasoner.md)
+* [All processes inside the system](./Sequences%20inside%20the%20System.md)
+* [Evaluation test and how we did it](./Evaluation%20Test.md)
+* [How to install and run this system](./Getting%20started.md)
+
+### About project
 Virtual Assistant is the project of the Erasmus-Plus program students in the Middlesex University, London.
 The main idea of the system is to control Smart-Home environment with dialogue based control interface.
 The system is developed to assists people with different preferences in their Activities of Daily Life (ADL).
@@ -40,7 +55,7 @@ described in the scenario template in the end of the proposal.
 
 ## Authors
 
-* **Bauyrzhan Ospan** http://t.me/naboox
+* **Bauyrzhan Ospan** http://t.me/naboox *He wrote this project and wiki, by the way*
 * **Mario Jose Quinde Li Say Tan**
 * **Kenzhegali Nurgaliyev**
 
@@ -75,4 +90,5 @@ Intelligent Environments](http://ieeexplore.ieee.org/document/6516530/)
 * [Context-based conflict management in pervasive platforms](http://ieeexplore.ieee.org/document/7917567/)
 * [SVM-Based Multimodal Classification of Activities of Daily Living in Health Smart Homes: Sensors, Algorithms, and First Experimental Results](http://ieeexplore.ieee.org/abstract/document/5352277/)
 * [Context-Aware User Modeling and Semantic Interoperability in Smart Home Environments](http://ieeexplore.ieee.org/document/6735563/)
-
+* [Text Categorization by Backpropagation Network](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.206.4349&rep=rep1&type=pdf)
+* [Simulation of a Simple Bio-Mimetic Robot with Neuromorphic Control System and Optimization Based on the Genetic Algorithm](http://ijiet.com/wp-content/uploads/2017/09/9.pdf)
