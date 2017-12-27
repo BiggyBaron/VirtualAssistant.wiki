@@ -5,16 +5,16 @@
 ### Wiki pages
 There are wiki pages about this project, you can find all information there.
 * [Home page](https://github.com/BiggyBaron/VirtualAssistant/wiki)
-* [Terminology used](https://github.com/BiggyBaron/VirtualAssistant/wiki/Dictionary)
-* [Project structure: folders and files (What they do)](https://github.com/BiggyBaron/VirtualAssistant/wiki/Project%20structure)
-* [Architecture of the system](https://github.com/BiggyBaron/VirtualAssistant/wiki/Architecture)
-0. [Main function that controls all systems](https://github.com/BiggyBaron/VirtualAssistant/wiki/Main%20functions)
-1. [Classification Component](https://github.com/BiggyBaron/VirtualAssistant/wiki/Classification)
-2. [Rule-Based Reasoner Module](https://github.com/BiggyBaron/VirtualAssistant/wiki/Rule%20Based%20Reasoner)
-3. [Case-Based Reasoner Module](https://github.com/BiggyBaron/VirtualAssistant/wiki/Case-Based%20Reasoner)
-* [All processes inside the system](https://github.com/BiggyBaron/VirtualAssistant/wiki/Sequences%20inside%20the%20System)
-* [Evaluation test and how we did it](https://github.com/BiggyBaron/VirtualAssistant/wiki/Evaluation%20Test)
-* [How to install and run this system](https://github.com/BiggyBaron/VirtualAssistant/wiki/Getting%20started)
+* [Terminology used](https://github.com/BiggyBaron/VirtualAssistant/wiki/1.-Dictionary)
+* [Project structure: folders and files (What they do)](https://github.com/BiggyBaron/VirtualAssistant/wiki/2.-Project%20structure)
+* [Architecture of the system](https://github.com/BiggyBaron/VirtualAssistant/wiki/3.-Architecture)
+0. [Main function that controls all systems](https://github.com/BiggyBaron/VirtualAssistant/wiki/3.0.-Main%20functions)
+1. [Classification Component](https://github.com/BiggyBaron/VirtualAssistant/wiki/3.1.-Classification)
+2. [Rule-Based Reasoner Module](https://github.com/BiggyBaron/VirtualAssistant/wiki/3.2.-Rule-Based%20Reasoner)
+3. [Case-Based Reasoner Module](https://github.com/BiggyBaron/VirtualAssistant/wiki/3.3.-Case-Based%20Reasoner)
+* [All processes inside the system](https://github.com/BiggyBaron/VirtualAssistant/wiki/4.-Sequences%20inside%20the%20System)
+* [Evaluation test and how we did it](https://github.com/BiggyBaron/VirtualAssistant/wiki/5.-Evaluation%20Test)
+* [How to install and run this system](https://github.com/BiggyBaron/VirtualAssistant/wiki/6.-Getting%20started)
 
 ### About project
 Virtual Assistant is the project of the Erasmus-Plus program students in the Middlesex University, London.
