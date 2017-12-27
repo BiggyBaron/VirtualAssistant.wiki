@@ -9,7 +9,7 @@ processes and lifelines of the software. Here you can find answers to the questi
 * How data transfers inside the solution?
 * What does every module do?  
 
-![UML sequence diagram](./images/UML.png)
+![UML sequence diagram](./UML.png)
 
 #### If there is no conflict
 1.1 User sends command (makes order) to GUI.  

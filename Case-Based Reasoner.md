@@ -33,7 +33,7 @@ Fig. 2. Genetic Algorithm
 
 We have used two types of Case-Based Reasoner. First one was created without weights of the 
 user`s personal preferences. Second one has it. As a result, second one reached best result (94%)
-in 32 epochs. THe first one reached only 88% and stacked at it at 10th epoch.  
+in 32 epochs. THe first one reached only 81,5% and stacked at it at 10th epoch.  
 ![GA with different CBR](CBR.png)  
 Fig. 3. Different results of GA with CBRs  
 
@@ -73,7 +73,7 @@ steadily decreasing (Cell Usertype 2 x Usertype 2). The same pattern for reasons
 the Cell Reason 1 x Reason 1 was steadily growing, while the Cell Reason 2 x Reason 2 decreasing step
 by step at each epoch.  
 There is possibility that the population has prematurely converged to a sub-optimal solution,
-which can be efficient but not the best solution. To eliminate such scenario, there were multiple
+which can be efficient but not the best solution as usual for heuristic algorithms. To eliminate such scenario, there were multiple
 executions of the genetic algorithm. As a result, all of them lead to the similar solution.  
 What is more, there was not implemented cross-over function, we just declared set of mutations.
 ```Python
@@ -85,7 +85,7 @@ What is more, there was not implemented cross-over function, we just declared se
     newI.sort()
     newI = list(newI for newI, _ in itertools.groupby(newI))  # It creates pattern of mutations
 ```  
-New genome is contracted from superposition of old genome and mutation. 
+New genome is created from superposition of old genome and mutation. 
 ![New genome](./mutation11.png)  
 Fig. 4. Creation of the new genome    
 It reached the best result at 32th generation that is the 3200 genomes later.   
