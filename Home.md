@@ -55,7 +55,7 @@ described in the scenario template in the end of the proposal.
 
 ## Authors
 
-* **Bauyrzhan Ospan** http://t.me/naboox *He wrote this project and wiki, by the way*
+* **Bauyrzhan Ospan** http://t.me/naboox 
 * **Mario Jose Quinde Li Say Tan**
 * **Kenzhegali Nurgaliyev**
 
